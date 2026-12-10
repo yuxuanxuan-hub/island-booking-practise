@@ -640,12 +640,14 @@
             <div class="cards-grid" id="cards-grid">
 
                 <!-- Card 1 -->
-                <div class="card" data-region="台北" data-theme="戶外" data-time="半天" data-price="1800">
+                <a href="./product-detail.html" class="card" data-region="台北" data-theme="戶外" data-time="半天"
+                    data-price="1800">
                     <div class="card-img">
                         <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=75" alt="木升探險"
                             loading="lazy" />
                         <div class="card-badge">戶外冒險</div>
-                        <button class="card-fav" onclick="toggleFav(this)">♡</button>
+                        <!-- 加上 event.preventDefault() 避免點愛心時跳轉頁面 -->
+                        <button class="card-fav" onclick="event.preventDefault(); toggleFav(this);">♡</button>
                     </div>
                     <div class="card-body">
                         <div class="card-type">戶外冒險</div>
@@ -660,7 +662,7 @@
                             <span class="rating-count">(312)</span>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- Card 2 -->
                 <div class="card" data-region="新北" data-theme="手作" data-time="3小時" data-price="980">
